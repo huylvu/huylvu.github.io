@@ -3,145 +3,126 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="My Blog - Writing and Sharing">
-        <title>Huy Le Vu - Blog</title>
+        <meta name="description" content="Notes by Huy Le Vu on applied economics, econometrics, research workflows, and writing tools.">
+        <meta name="author" content="Huy Le Vu">
+        <link rel="canonical" href="https://huylvu.github.io/blog/">
+        <meta property="og:title" content="Blog — Huy Le Vu">
+        <meta property="og:description" content="Notes by Huy Le Vu on applied economics, econometrics, research workflows, and writing tools.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://huylvu.github.io/blog/">
+        <meta property="og:image" content="https://huylvu.github.io/avt.jpg">
+        <meta property="og:site_name" content="Huy Le Vu">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Blog — Huy Le Vu">
+        <meta name="twitter:description" content="Notes by Huy Le Vu on applied economics, econometrics, research workflows, and writing tools.">
+        <title>Blog — Huy Le Vu</title>
         <link rel="icon" type="image/jpeg" href="/avt.jpg">
-        <link rel="stylesheet" type="text/css" href="/style.css">
+        <link rel="stylesheet" type="text/css" href="/style.css?v=20260718">
+        <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Huy Le Vu — Blog",
+  "url": "https://huylvu.github.io/blog/",
+  "author": {
+    "@id": "https://huylvu.github.io/#huy-le-vu"
+  },
+  "blogPost": [
+    {
+      "@type": "BlogPosting",
+      "headline": "CONCEPTUAL ASPECTS OF GLOBAL VALUE CHAINS",
+      "url": "https://huylvu.github.io/blog/posts/gvc_concept/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "A Lightweight Stata Workflow for Research",
+      "url": "https://huylvu.github.io/blog/posts/tool-stata-workflow/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Course Notes — Principles of Microeconomics, Fall 2023 (MIT)",
+      "url": "https://huylvu.github.io/blog/posts/economic-course-notes-playlist/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Handy Markdown Shortcuts for Faster Writing",
+      "url": "https://huylvu.github.io/blog/posts/tip-markdown-shortcuts/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Econometric Specification Notes: Identification and Robustness",
+      "url": "https://huylvu.github.io/blog/posts/econometric-specification-notes/"
+    }
+  ]
+}
+        </script>
     </head>
     <body>
-        <div class="main-wrapper">
+        <main class="main-wrapper">
             <div class="main-col">
-                <div class="papers-block">
-                    <p><a href="/">← Back to homepage</a></p>
-                    <h2 class="papers-title">My Blog</h2>
-                    <p>Notes, writing and sharing across topics: Favourite paper, Tool, Economic, Tip, Econometric.</p>
-                    <div id="filter-bar" class="filter-bar"></div>
-                    <div id="posts-list" class="blog-list"></div>
-                </div>
+                <p><a href="/">&larr; Back to homepage</a></p>
+                <h1 class="papers-title">Blog</h1>
+                <p>Notes on applied economics, econometrics, research workflows, and writing tools.</p>
+                <nav id="filter-bar" class="filter-bar" aria-label="Filter posts by topic">
+                    <button class="filter-chip active" type="button" data-topic="all">All</button>
+                    <button class="filter-chip" type="button" data-topic="favourite-paper">Favourite papers</button><button class="filter-chip" type="button" data-topic="tool">Tools</button><button class="filter-chip" type="button" data-topic="economic">Economics</button><button class="filter-chip" type="button" data-topic="tip">Tips</button><button class="filter-chip" type="button" data-topic="econometric">Econometrics</button>
+                </nav>
+            <section class="papers-block blog-topic" data-topic="favourite-paper">
+                <h2 class="papers-title">Favourite papers</h2>
+                <article class="post-card">
+                    <h3 class="post-title"><a href="/blog/posts/gvc_concept/">CONCEPTUAL ASPECTS OF GLOBAL VALUE CHAINS</a></h3>
+                    <div class="post-meta"><time datetime="2025-01-09">2025-01-09</time></div>
+                    <p class="post-summary">GVC participation, Backward, Forward.</p>
+                </article>
+            </section>
+            <section class="papers-block blog-topic" data-topic="tool">
+                <h2 class="papers-title">Tools</h2>
+                <article class="post-card">
+                    <h3 class="post-title"><a href="/blog/posts/tool-stata-workflow/">A Lightweight Stata Workflow for Research</a></h3>
+                    <div class="post-meta"><time datetime="2025-01-01">2025-01-01</time></div>
+                    <p class="post-summary">Project structure, master do-file, logging and reproducibility.</p>
+                </article>
+            </section>
+            <section class="papers-block blog-topic" data-topic="economic">
+                <h2 class="papers-title">Economics</h2>
+                <article class="post-card">
+                    <h3 class="post-title"><a href="/blog/posts/economic-course-notes-playlist/">Course Notes — Principles of Microeconomics, Fall 2023 (MIT)</a></h3>
+                    <div class="post-meta"><time datetime="2025-01-16">2025-01-16</time></div>
+                    <p class="post-summary">Structured notes by lecture from the playlist; updated progressively.</p>
+                </article>
+            </section>
+            <section class="papers-block blog-topic" data-topic="tip">
+                <h2 class="papers-title">Tips</h2>
+                <article class="post-card">
+                    <h3 class="post-title"><a href="/blog/posts/tip-markdown-shortcuts/">Handy Markdown Shortcuts for Faster Writing</a></h3>
+                    <div class="post-meta"><time datetime="2025-01-04">2025-01-04</time></div>
+                    <p class="post-summary">Quick separators, callouts, fenced code, and list shortcuts.</p>
+                </article>
+            </section>
+            <section class="papers-block blog-topic" data-topic="econometric">
+                <h2 class="papers-title">Econometrics</h2>
+                <article class="post-card">
+                    <h3 class="post-title"><a href="/blog/posts/econometric-specification-notes/">Econometric Specification Notes: Identification and Robustness</a></h3>
+                    <div class="post-meta"><time datetime="2025-01-16">2025-01-16</time></div>
+                    <p class="post-summary">Checklist for credible identification, robust inference, and clear reporting.</p>
+                </article>
+            </section>
             </div>
-        </div>
-
+        </main>
         <script>
         (function() {
-            function escapeHTML(str) {
-                return (str || '').replace(/[&<>"']/g, function(m) {
-                    return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'})[m];
+            var buttons = document.querySelectorAll('.filter-chip');
+            var sections = document.querySelectorAll('.blog-topic');
+            buttons.forEach(function(button) {
+                button.addEventListener('click', function() {
+                    var topic = this.getAttribute('data-topic');
+                    buttons.forEach(function(item) { item.classList.toggle('active', item === button); });
+                    sections.forEach(function(section) {
+                        section.hidden = topic !== 'all' && section.getAttribute('data-topic') !== topic;
+                    });
                 });
-            }
-            function formatDate(iso) {
-                try {
-                    var d = new Date(iso);
-                    if (isNaN(d)) return iso;
-                    var day = String(d.getDate()).padStart(2, '0');
-                    var month = String(d.getMonth() + 1).padStart(2, '0');
-                    var year = d.getFullYear();
-                    return day + '/' + month + '/' + year;
-                } catch (e) { return iso; }
-            }
-            function estimateReadingTime(text) {
-                var words = (text || '').trim().split(/\s+/).filter(Boolean).length;
-                var minutes = Math.max(1, Math.round(words / 200));
-                return minutes + ' min read';
-            }
-
-            var ORDER = ['favourite-paper', 'tool', 'economic', 'tip', 'econometric'];
-            var TITLE = {
-                'favourite-paper': 'Favourite paper',
-                'tool': 'Tool',
-                'economic': 'Economic',
-                'tip': 'Tip',
-                'econometric': 'Econometric'
-            };
-
-            function renderFilterBar(active) {
-                var bar = document.getElementById('filter-bar');
-                var allActive = active === 'all';
-                var html = '';
-                html += '<span class="filter-chip' + (allActive ? ' active' : '') + '" data-topic="all">All</span>';
-                for (var i = 0; i < ORDER.length; i++) {
-                    var k = ORDER[i];
-                    html += '<span class="filter-chip' + (active === k ? ' active' : '') + '" data-topic="' + k + '">' + TITLE[k] + '</span>';
-                }
-                bar.innerHTML = html;
-                bar.onclick = function(e) {
-                    var t = e.target;
-                    if (!t || !t.classList.contains('filter-chip')) return;
-                    var topic = t.getAttribute('data-topic');
-                    currentTopic = topic;
-                    renderPosts();
-                    renderFilterBar(currentTopic);
-                };
-            }
-
-            var POSTS = [];
-            var currentTopic = 'all';
-
-            function renderPosts() {
-                var container = document.getElementById('posts-list');
-                if (!Array.isArray(POSTS) || POSTS.length === 0) {
-                    container.innerHTML = '<p>No posts yet.</p>';
-                    return;
-                }
-                var groups = { };
-                for (var i = 0; i < POSTS.length; i++) {
-                    var p = POSTS[i];
-                    var key = p.topic || 'other';
-                    (groups[key] = groups[key] || []).push(p);
-                }
-                ORDER.forEach(function(k) { if (Array.isArray(groups[k])) groups[k].sort(function(a,b){return new Date(b.date)-new Date(a.date);}); });
-
-                var toRender = [];
-                if (currentTopic === 'all') {
-                    for (var oi = 0; oi < ORDER.length; oi++) {
-                        var k = ORDER[oi];
-                        var arr = groups[k] || [];
-                        toRender.push({ title: TITLE[k], posts: arr });
-                    }
-                } else {
-                    var arr2 = groups[currentTopic] || [];
-                    toRender.push({ title: TITLE[currentTopic] || currentTopic, posts: arr2 });
-                }
-
-                var html = '';
-                for (var gi = 0; gi < toRender.length; gi++) {
-                    var sec = toRender[gi];
-                    html += '<div class="papers-block">'
-                         +   '<h2 class="papers-title">' + escapeHTML(sec.title) + '</h2>';
-                    if (!sec.posts || sec.posts.length === 0) {
-                        html += '<div class="post-card"><div class="post-meta">No posts.</div></div>';
-                    } else {
-                        for (var j = 0; j < sec.posts.length; j++) {
-                            var p = sec.posts[j];
-                            var href = '/blog/post.html?slug=' + encodeURIComponent(p.slug);
-                            var topic = p.topic ? '<span class="topic-badge">' + escapeHTML(TITLE[p.topic] || p.topic) + '</span>' : '';
-                            var reading = p.summary ? estimateReadingTime(p.summary) : '';
-                            html += '<article class="post-card" style="position:relative">'
-                                 +   '<a class="card-link" href="' + href + '" aria-label="Open post"></a>'
-                                 +   '<h3 class="post-title">' + escapeHTML(p.title) + '</h3>'
-                                 +   '<div class="post-meta">' + topic + escapeHTML(formatDate(p.date)) + (reading ? ' <span class="dot"></span> ' + reading : '') + '</div>'
-                                 +   (p.summary ? '<p class="post-summary">' + escapeHTML(p.summary) + '</p>' : '')
-                                 + '</article>';
-                        }
-                    }
-                    html += '</div>';
-                }
-                container.innerHTML = html;
-            }
-
-            fetch('/blog/posts.json')
-                .then(function(r) { return r.json(); })
-                .then(function(posts) {
-                    POSTS = posts || [];
-                    renderFilterBar(currentTopic);
-                    renderPosts();
-                })
-                .catch(function() {
-                    var container = document.getElementById('posts-list');
-                    container.innerHTML = '<p>Failed to load posts.</p>';
-                });
+            });
         })();
         </script>
     </body>
-    </html>
-
-
+</html>

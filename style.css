@@ -635,6 +635,23 @@ div.separator {
     }
 }
 
+@media (max-width: 768px) {
+    body {
+        margin-left: 0;
+    }
+
+    .main-wrapper {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .main-col,
+    .side-col {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
 /* ═══════════════════════════════════════════
    Avatar / Hero banner
    ═══════════════════════════════════════════ */

@@ -192,7 +192,7 @@ window.BOOKMARK_LIBRARY = {
                         },
                         {
                             "name": "Huy Lê Vũ",
-                            "url": "https://huylevu.com/",
+                            "url": "https://huylvu.github.io/",
                             "note": "",
                             "visibility": "public",
                             "searchTerms": "Default My Site"
