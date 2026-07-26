@@ -96,6 +96,14 @@
   ],
   "projects": [
     {
+      "organization": "Smart Green Transformation Center - VinUniversity",
+      "org_url": "https://vinuni.edu.vn/",
+      "items": [
+        { "year": "2026", "title": "Vietnam Industry Innovation Index - Research Assistant" },
+        { "year": "2026", "title": "Ho Chi Minh City EV Shift survey - Research Assistant" }
+      ]
+    },
+    {
       "organization": "Development and Policies Research Center - DEPOCEN",
       "org_url": "https://depocen.org/en/",
       "items": [
