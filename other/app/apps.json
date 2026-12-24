@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Vietnam Grid Atlas",
+  "url": "/other/energy-checking/",
+  "text": "Power plants, transmission lines, substations and data centers in Vietnam on one interactive map.",
+  "images": []
+ },
+ {
+  "name": "Control Your AI Mind",
+  "url": "/other/ai-mind/",
+  "text": "A bilingual course and hub for economists and researchers who want to work with AI agents: how to brief them, give them context and check what they produce.",
+  "images": []
+ },
+ {
+  "name": "Researchers I follow",
+  "url": "/other/research-experts/",
+  "text": "Researchers I follow, searchable by field, department and selected work.",
+  "images": []
+ },
+ {
+  "name": "X Repost Atlas",
+  "url": "/other/x-reposts/",
+  "text": "Ideas, tools and papers I reposted on X, grouped by topic and searchable. Your own notes stay in your browser.",
+  "images": []
+ },
+ {
+  "name": "Bookshelf",
+  "url": "/other/bookshelf/",
+  "text": "Books and papers I read over the past year.",
+  "images": []
+ },
+ {
+  "name": "Thiên Bàn",
+  "url": "/other/thien-ban/",
+  "text": "A Vietnamese Tử Vi (Zi Wei Dou Shu) app that casts a birth chart and explains each palace from classical sources. Private beta.",
+  "images": []
+ },
+ {
+  "name": "Tobacco Tax Simulator",
+  "url": "",
+  "text": "Built at DEPOCEN to simulate tobacco tax paths over five years: consumption, retail price, revenue, smoking prevalence and deaths. Internal, so only screenshots are shown.",
+  "images": [
+   {
+    "src": "/other/app/images/tax-simulation-intro.jpg",
+    "alt": "Introduction screen of the Tax Simulation App",
+    "caption": "Intro page with project framing and the main policy outcomes tracked by the model."
+   },
+   {
+    "src": "/other/app/images/tax-simulation-analysis.jpg",
+    "alt": "Comparison plot inside the Tax Simulation App",
+    "caption": "Scenario analysis view for comparing simulated consumption and related outcomes over time."
+   }
+  ]
+ },
+ {
+  "name": "Tobacco Mapping 2025",
+  "url": "",
+  "text": "A map of tobacco retailers in Hanoi and Ho Chi Minh City with products, brands and prices. Internal, so only screenshots are shown.",
+  "images": [
+   {
+    "src": "/other/app/images/tobacco-mapping-overview.jpg",
+    "alt": "Overview screen of Tobacco Mapping 2025",
+    "caption": "Overview page introducing the mapping workflow for tobacco retailers and available product data."
+   },
+   {
+    "src": "/other/app/images/tobacco-mapping-filters.jpg",
+    "alt": "Filter and popup screen in Tobacco Mapping 2025",
+    "caption": "Map view with location filters, store attributes, and popup-level product-price inspection."
+   }
+  ]
+ }
+]

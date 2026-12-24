@@ -1,0 +1,112 @@
+[
+ {
+  "title": "Vietnam Railway Network",
+  "text": "Comprehensive visualization of Vietnam's railway infrastructure and connections.",
+  "images": [
+   {
+    "src": "/other/map/image/web/vn_train.webp",
+    "alt": "Vietnam Railway Network",
+    "thumb": "/other/map/image/web/vn_train-s.webp"
+   }
+  ]
+ },
+ {
+  "title": "Vietnam Fire Incidents",
+  "text": "Geospatial analysis of fire incident distribution and hotspots across Vietnam.",
+  "images": [
+   {
+    "src": "/other/map/image/web/vn_fire.webp",
+    "alt": "Vietnam Fire Incidents",
+    "thumb": "/other/map/image/web/vn_fire-s.webp"
+   }
+  ]
+ },
+ {
+  "title": "Vietnam Drowning Incidents",
+  "text": "Spatial mapping of drowning incidents for risk assessment and prevention planning.",
+  "images": [
+   {
+    "src": "/other/map/image/web/vn_drowning.webp",
+    "alt": "Vietnam Drowning Incidents",
+    "thumb": "/other/map/image/web/vn_drowning-s.webp"
+   }
+  ]
+ },
+ {
+  "title": "Vietnam Open Data",
+  "text": "Open data visualization showcasing publicly available geographic information.",
+  "images": [
+   {
+    "src": "/other/map/image/web/vn_opendata.webp",
+    "alt": "Vietnam Open Data",
+    "thumb": "/other/map/image/web/vn_opendata-s.webp"
+   }
+  ]
+ },
+ {
+  "title": "Vietnam Contour Map",
+  "text": "Elevation contour lines revealing the topographic relief of Vietnam.",
+  "images": [
+   {
+    "src": "/other/map/image/web/vn_contour.webp",
+    "alt": "Vietnam Contour Map",
+    "thumb": "/other/map/image/web/vn_contour-s.webp"
+   }
+  ]
+ },
+ {
+  "title": "Vietnam Topographic Map",
+  "text": "Detailed topographic representation showing terrain features and elevations.",
+  "images": [
+   {
+    "src": "/other/map/image/web/vn_topo.webp",
+    "alt": "Vietnam Topographic Map",
+    "thumb": "/other/map/image/web/vn_topo-s.webp"
+   }
+  ]
+ },
+ {
+  "title": "Japan Climate Map",
+  "text": "Climate classification and temperature distribution across the Japanese archipelago.",
+  "images": [
+   {
+    "src": "/other/map/image/web/japan_climate.webp",
+    "alt": "Japan Climate Map",
+    "thumb": "/other/map/image/web/japan_climate-s.webp"
+   }
+  ]
+ },
+ {
+  "title": "France Population Density",
+  "text": "Population density visualization showing urban concentration patterns in France.",
+  "images": [
+   {
+    "src": "/other/map/image/web/france_population.webp",
+    "alt": "France Population Density",
+    "thumb": "/other/map/image/web/france_population-s.webp"
+   }
+  ]
+ },
+ {
+  "title": "Brazil Choropleth",
+  "text": "Statistical choropleth map displaying regional data distribution across Brazilian states.",
+  "images": [
+   {
+    "src": "/other/map/image/web/brazil_chorolepth.webp",
+    "alt": "Brazil Choropleth Map",
+    "thumb": "/other/map/image/web/brazil_chorolepth-s.webp"
+   }
+  ]
+ },
+ {
+  "title": "Iberia Landcover",
+  "text": "Land use and vegetation coverage mapping of the Iberian Peninsula.",
+  "images": [
+   {
+    "src": "/other/map/image/web/iberia_landcover.webp",
+    "alt": "Iberia Landcover",
+    "thumb": "/other/map/image/web/iberia_landcover-s.webp"
+   }
+  ]
+ }
+]

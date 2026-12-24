@@ -3,6 +3,7 @@
    Light = default. Dark activated via [data-theme="dark"] on <html>
    ═══════════════════════════════════════════ */
 :root {
+    color-scheme: only light; /* stops browsers from auto-darkening the light theme */
     --bg: #fff;
     --text: #222;
     --text-secondary: #555;
@@ -62,6 +63,7 @@
 }
 
 [data-theme="dark"] {
+    color-scheme: dark;
     --bg: #0a0a0f;
     --text: #d0d0d0;
     --text-secondary: #999;

@@ -10,14 +10,17 @@
         <meta property="og:description" content="Notes by Huy Le Vu on applied economics, econometrics, research workflows, and writing tools.">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://huylvu.github.io/blog/">
-        <meta property="og:image" content="https://huylvu.github.io/avt.jpg">
+        <meta property="og:image" content="https://huylvu.github.io/site/share.jpg">
         <meta property="og:site_name" content="Huy Le Vu">
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="Blog — Huy Le Vu">
         <meta name="twitter:description" content="Notes by Huy Le Vu on applied economics, econometrics, research workflows, and writing tools.">
+        <meta name="darkreader-lock">
         <title>Blog — Huy Le Vu</title>
         <link rel="icon" type="image/jpeg" href="/avt.jpg">
-        <link rel="stylesheet" type="text/css" href="/style.css?v=20260718">
+        <link rel="stylesheet" type="text/css" href="/style.css?v=20261223">
+        <link rel="stylesheet" type="text/css" href="/site/site.css?v=21">
+        <script>(function(){var s=null;try{s=localStorage.getItem('theme')}catch(e){}if(s==='dark'||(!s&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')})();</script>
         <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,7 +33,7 @@
   "blogPost": [
     {
       "@type": "BlogPosting",
-      "headline": "CONCEPTUAL ASPECTS OF GLOBAL VALUE CHAINS",
+      "headline": "Conceptual Aspects of Global Value Chains",
       "url": "https://huylvu.github.io/blog/posts/gvc_concept/"
     },
     {
@@ -57,72 +60,40 @@
 }
         </script>
     </head>
-    <body>
-        <main class="main-wrapper">
-            <div class="main-col">
-                <p><a href="/">&larr; Back to homepage</a></p>
-                <h1 class="papers-title">Blog</h1>
-                <p>Notes on applied economics, econometrics, research workflows, and writing tools.</p>
-                <nav id="filter-bar" class="filter-bar" aria-label="Filter posts by topic">
-                    <button class="filter-chip active" type="button" data-topic="all">All</button>
-                    <button class="filter-chip" type="button" data-topic="favourite-paper">Favourite papers</button><button class="filter-chip" type="button" data-topic="tool">Tools</button><button class="filter-chip" type="button" data-topic="economic">Economics</button><button class="filter-chip" type="button" data-topic="tip">Tips</button><button class="filter-chip" type="button" data-topic="econometric">Econometrics</button>
-                </nav>
-            <section class="papers-block blog-topic" data-topic="favourite-paper">
-                <h2 class="papers-title">Favourite papers</h2>
-                <article class="post-card">
-                    <h3 class="post-title"><a href="/blog/posts/gvc_concept/">CONCEPTUAL ASPECTS OF GLOBAL VALUE CHAINS</a></h3>
-                    <div class="post-meta"><time datetime="2025-01-09">2025-01-09</time></div>
-                    <p class="post-summary">GVC participation, Backward, Forward.</p>
-                </article>
-            </section>
-            <section class="papers-block blog-topic" data-topic="tool">
-                <h2 class="papers-title">Tools</h2>
-                <article class="post-card">
-                    <h3 class="post-title"><a href="/blog/posts/tool-stata-workflow/">A Lightweight Stata Workflow for Research</a></h3>
-                    <div class="post-meta"><time datetime="2025-01-01">2025-01-01</time></div>
-                    <p class="post-summary">Project structure, master do-file, logging and reproducibility.</p>
-                </article>
-            </section>
-            <section class="papers-block blog-topic" data-topic="economic">
-                <h2 class="papers-title">Economics</h2>
-                <article class="post-card">
-                    <h3 class="post-title"><a href="/blog/posts/economic-course-notes-playlist/">Course Notes — Principles of Microeconomics, Fall 2023 (MIT)</a></h3>
-                    <div class="post-meta"><time datetime="2025-01-16">2025-01-16</time></div>
-                    <p class="post-summary">Structured notes by lecture from the playlist; updated progressively.</p>
-                </article>
-            </section>
-            <section class="papers-block blog-topic" data-topic="tip">
-                <h2 class="papers-title">Tips</h2>
-                <article class="post-card">
-                    <h3 class="post-title"><a href="/blog/posts/tip-markdown-shortcuts/">Handy Markdown Shortcuts for Faster Writing</a></h3>
-                    <div class="post-meta"><time datetime="2025-01-04">2025-01-04</time></div>
-                    <p class="post-summary">Quick separators, callouts, fenced code, and list shortcuts.</p>
-                </article>
-            </section>
-            <section class="papers-block blog-topic" data-topic="econometric">
-                <h2 class="papers-title">Econometrics</h2>
-                <article class="post-card">
-                    <h3 class="post-title"><a href="/blog/posts/econometric-specification-notes/">Econometric Specification Notes: Identification and Robustness</a></h3>
-                    <div class="post-meta"><time datetime="2025-01-16">2025-01-16</time></div>
-                    <p class="post-summary">Checklist for credible identification, robust inference, and clear reporting.</p>
-                </article>
-            </section>
+    <body class="site">
+        <header class="mast" data-mast data-head="27" data-side="R">
+            <canvas id="crowd" aria-hidden="true"></canvas>
+            <nav class="bar" aria-label="Main"><a href="/">Huy Le Vu</a><a href="/research/">Research</a><a href="/blog/">Blog</a><a href="/cv/">CV</a><button id="theme" type="button">Dark</button></nav>
+            <div class="title"><h1>Notes</h1><p>On econometrics, research workflows and papers I like.</p></div>
+        </header>
+        <main class="sheet">
+            <div class="filters" role="group" aria-label="Filter notes by topic">
+                <button class="filter-chip active" type="button" aria-pressed="true" data-topic="all">All</button>
+                <button class="filter-chip" type="button" aria-pressed="false" data-topic="favourite-paper">Favourite papers</button><button class="filter-chip" type="button" aria-pressed="false" data-topic="tool">Tools</button><button class="filter-chip" type="button" aria-pressed="false" data-topic="economic">Economics</button><button class="filter-chip" type="button" aria-pressed="false" data-topic="tip">Tips</button><button class="filter-chip" type="button" aria-pressed="false" data-topic="econometric">Econometrics</button>
             </div>
+            <article class="entry" data-topic="economic">
+                <time datetime="2025-01-16">16 January 2025</time>
+                <div><h2><a href="/blog/posts/economic-course-notes-playlist/">Course Notes — Principles of Microeconomics, Fall 2023 (MIT)</a></h2><p>Structured notes by lecture from the playlist; updated progressively.</p></div>
+            </article>
+            <article class="entry" data-topic="econometric">
+                <time datetime="2025-01-16">16 January 2025</time>
+                <div><h2><a href="/blog/posts/econometric-specification-notes/">Econometric Specification Notes: Identification and Robustness</a></h2><p>Checklist for credible identification, robust inference, and clear reporting.</p></div>
+            </article>
+            <article class="entry" data-topic="favourite-paper">
+                <time datetime="2025-01-09">9 January 2025</time>
+                <div><h2><a href="/blog/posts/gvc_concept/">Conceptual Aspects of Global Value Chains</a></h2><p>GVC participation, Backward, Forward.</p></div>
+            </article>
+            <article class="entry" data-topic="tip">
+                <time datetime="2025-01-04">4 January 2025</time>
+                <div><h2><a href="/blog/posts/tip-markdown-shortcuts/">Handy Markdown Shortcuts for Faster Writing</a></h2><p>Quick separators, callouts, fenced code, and list shortcuts.</p></div>
+            </article>
+            <article class="entry" data-topic="tool">
+                <time datetime="2025-01-01">1 January 2025</time>
+                <div><h2><a href="/blog/posts/tool-stata-workflow/">A Lightweight Stata Workflow for Research</a></h2><p>Project structure, master do-file, logging and reproducibility.</p></div>
+            </article>
         </main>
-        <script>
-        (function() {
-            var buttons = document.querySelectorAll('.filter-chip');
-            var sections = document.querySelectorAll('.blog-topic');
-            buttons.forEach(function(button) {
-                button.addEventListener('click', function() {
-                    var topic = this.getAttribute('data-topic');
-                    buttons.forEach(function(item) { item.classList.toggle('active', item === button); });
-                    sections.forEach(function(section) {
-                        section.hidden = topic !== 'all' && section.getAttribute('data-topic') !== topic;
-                    });
-                });
-            });
-        })();
-        </script>
+        <footer class="end"><a href="/">Huy Le Vu</a><a href="/research/">Research</a><a href="/blog/">Blog</a><a href="/cv/">CV</a><a href="mailto:huymaeco@gmail.com">huymaeco@gmail.com</a></footer>
+        <script src="/site/crowd.js?v=15"></script>
+        <script src="/site/site.js?v=13"></script>
     </body>
 </html>

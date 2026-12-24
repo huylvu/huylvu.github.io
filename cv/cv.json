@@ -1,0 +1,172 @@
+{
+  "updated": "December 2026",
+  "interests": "International trade, development economics, environmental economics",
+  "education": [
+    {
+      "year": "2024",
+      "what": "B.A. in International Economics",
+      "where": "Foreign Trade University (FTU)",
+      "note": "GPA 3.6/4. Thesis score 9.4/10."
+    }
+  ],
+  "experience": [
+    {
+      "year": "2026",
+      "what": "Research Analyst",
+      "where": "Trade and digital policy consulting, Hanoi"
+    },
+    {
+      "year": "2026",
+      "what": "Research Assistant",
+      "where": "Smart Green Transformation Center, VinUniversity"
+    },
+    {
+      "year": "2024–2026",
+      "what": "Research Assistant",
+      "where": "Development and Policies Research Center (DEPOCEN)"
+    },
+    {
+      "year": "2023–2024",
+      "what": "Coordinator",
+      "where": "AVSE Global"
+    },
+    {
+      "year": "2023–2024",
+      "what": "Collaborator",
+      "where": "Mekong Development Research Institute (MDRI)"
+    },
+    {
+      "year": "2023",
+      "what": "Research Intern",
+      "where": "Vietnam Institute for Economics and Policy Research (VEPR)"
+    }
+  ],
+  "projects": [
+    {
+      "year": "2026",
+      "what": "Trade efficiency and food safety for agricultural and perishable goods",
+      "where": "LINC. Team member, DEPOCEN"
+    },
+    {
+      "year": "2026",
+      "what": "Green Circular Economy baseline survey in Thai Nguyen and Cao Bang",
+      "where": "KOICA. Team member, DEPOCEN"
+    },
+    {
+      "year": "2024–2026",
+      "what": "Disability Project (5 rounds)",
+      "where": "CRS, USAID. Team member, DEPOCEN"
+    },
+    {
+      "year": "2024–2026",
+      "what": "CAFSUS: Climate Change Mitigation in Agroforest Landscapes through Sustainable Sourcing Policies",
+      "where": "University of Copenhagen, Danish Ministry of Foreign Affairs. Team member, DEPOCEN"
+    },
+    {
+      "year": "2025",
+      "what": "Tobacco Price Survey (round 1)",
+      "where": "Economics for Health. Team member, DEPOCEN"
+    },
+    {
+      "year": "2024",
+      "what": "Viet Nam Multi Sector Assessment of the Typhoon Yagi Macroeconomic Impact",
+      "where": "UNDP. Team leader, DEPOCEN"
+    },
+    {
+      "year": "2024",
+      "what": "Evaluating open data portals in Vietnam",
+      "where": "World Bank. Team member, DEPOCEN"
+    },
+    {
+      "year": "2024",
+      "what": "Role of Access to Finance in SME Development in Viet Nam",
+      "where": "ADB. Team member, DEPOCEN"
+    },
+    {
+      "year": "2024",
+      "what": "Comprehensive Development Strategy of the Saigon River Corridor in Ho Chi Minh City",
+      "where": "Team member, AVSE Global"
+    },
+    {
+      "year": "2024",
+      "what": "Vietnam Global Leaders Forum 2024",
+      "where": "Organizing committee, AVSE Global"
+    },
+    {
+      "year": "2023–2024",
+      "what": "Vietnam Symposium in Supply Chain Management (2nd and 3rd VSSCM)",
+      "where": "Coordinator, AVSE Global"
+    },
+    {
+      "year": "2023",
+      "what": "Weather insurance for agriculture",
+      "where": "RWI – Leibniz Institute for Economic Research. Collaborator, MDRI"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2023",
+      "what": "Third prize, student science research competition",
+      "where": "Vietnam"
+    },
+    {
+      "year": "2023",
+      "what": "First prize, student science research competition",
+      "where": "Foreign Trade University"
+    },
+    {
+      "year": "2023",
+      "what": "Euréka Science Prize, economic field",
+      "where": "Vietnam"
+    }
+  ],
+  "conferences": [
+    {
+      "year": "2022, 2023, 2024",
+      "what": "Vietnam Economist Annual Meeting (VEAM)"
+    },
+    {
+      "year": "2023, 2024",
+      "what": "Vietnam Symposium in Supply Chain Management (VSSCM)"
+    },
+    {
+      "year": "2023",
+      "what": "WTO-Chair International Conference",
+      "where": "Public governance and social innovation in the re-globalization context"
+    },
+    {
+      "year": "2022",
+      "what": "WTO-Chair International Conference",
+      "where": "Technological advancement and the new context for international trade and investment"
+    }
+  ],
+  "service": [
+    {
+      "year": "2023–2024",
+      "what": "Teaching Assistant, Impact Evaluation",
+      "where": "Foreign Trade University"
+    },
+    {
+      "year": "",
+      "what": "Referee",
+      "where": "Thunderbird International Business Review; Managerial and Decision Economics"
+    }
+  ],
+  "skills": [
+    {
+      "year": "Software",
+      "what": "",
+      "where": "Stata, R and QGIS (proficient), Python, LaTeX, Excel, Word"
+    },
+    {
+      "year": "AI agents",
+      "what": "",
+      "where": "Codex, Antigravity, Claude Code"
+    },
+    {
+      "year": "Languages",
+      "what": "",
+      "where": "English (upper intermediate, IELTS 7.0, 2026), Vietnamese (native)"
+    }
+  ]
+}

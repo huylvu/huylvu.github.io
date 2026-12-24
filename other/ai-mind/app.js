@@ -69,7 +69,6 @@
             randomPull: 'Random pull from the stacks.',
             catalogCard: 'Catalog card',
             allStatuses: 'All',
-            formPending: 'Registration form link will be added here soon.',
             static: {
                 '#hero-title': 'Control Your AI Mind',
                 '.hero-subtitle': 'Agentic workflows for economists and research people.',
@@ -90,7 +89,7 @@
                 '#closing-manual': 'Course options',
                 '#closing-map': 'Start with the map',
                 '#manual-access-title': 'Enroll the course',
-                '#manual-access-description': 'Choose the level of support that matches the problem you need to solve. Registration will go through a short form.',
+                '#manual-access-description': 'Choose the level of support that matches the problem you need to solve. Registration is by email.',
                 '#manual-plan-basic-label': 'Self-paced',
                 '#manual-plan-basic-price': '500k',
                 '#manual-plan-basic-title': 'Self-paced setup',
@@ -103,8 +102,8 @@
                 '#manual-plan-training-price': '2000k',
                 '#manual-plan-training-title': 'Problem-focused training',
                 '#manual-plan-training-copy': 'Train around the specific issue you face, using your current knowledge, constraints, and workflow gaps.',
-                '#manual-access-note': 'The registration form link will be added here. It should ask which plan you choose, what problem you are facing, your current context, and your contact email so Huy can follow up via huymaeco@gmail.com.',
-                '#manual-form-label': 'Open registration form'
+                '#manual-access-note': 'Write to Huy with the plan you want, the problem you are facing, and what you already use. He will reply with the next steps and payment details.',
+                '#manual-form-label': 'Email Huy to enroll'
             }
         },
         vi: {
@@ -121,7 +120,6 @@
             randomPull: 'Rút ngẫu nhiên một phiếu từ kho.',
             catalogCard: 'Phiếu thư mục',
             allStatuses: 'Tất cả',
-            formPending: 'Link form đăng ký sẽ được gắn ở đây sau.',
             static: {
                 '#hero-title': 'Control Your AI Mind',
                 '.hero-subtitle': 'Quy trình tác nhân AI cho nhà kinh tế và người làm nghiên cứu.',
@@ -142,7 +140,7 @@
                 '#closing-manual': 'Xem gói học',
                 '#closing-map': 'Bắt đầu từ bản đồ',
                 '#manual-access-title': 'Đăng ký khoá học',
-                '#manual-access-description': 'Chọn mức hỗ trợ phù hợp với vấn đề bạn đang cần xử lý. Đăng ký sẽ đi qua một form ngắn.',
+                '#manual-access-description': 'Chọn mức hỗ trợ phù hợp với vấn đề bạn đang cần xử lý. Đăng ký qua email.',
                 '#manual-plan-basic-label': 'Tự học',
                 '#manual-plan-basic-price': '500k',
                 '#manual-plan-basic-title': 'Tự học theo lộ trình',
@@ -155,8 +153,8 @@
                 '#manual-plan-training-price': '2000k',
                 '#manual-plan-training-title': 'Training theo vấn đề thật',
                 '#manual-plan-training-copy': 'Training đúng vấn đề bạn đang gặp, dựa trên kiến thức sẵn có, ràng buộc và điểm nghẽn trong workflow hiện tại.',
-                '#manual-access-note': 'Link Google Form sẽ được gắn ở đây sau. Form cần hỏi: chọn gói nào, đang gặp vấn đề gì, bối cảnh/kiến thức hiện tại, và email liên hệ để Huy phản hồi qua huymaeco@gmail.com.',
-                '#manual-form-label': 'Điền form đăng ký'
+                '#manual-access-note': 'Viết cho Huy: bạn chọn gói nào, đang gặp vấn đề gì, và hiện đang dùng công cụ gì. Huy sẽ trả lời kèm các bước tiếp theo và cách thanh toán.',
+                '#manual-form-label': 'Gửi email đăng ký'
             }
         }
     };
@@ -845,9 +843,8 @@
         });
 
         formPlaceholderLinks.forEach(function(link) {
-            link.addEventListener('click', function(event) {
-                event.preventDefault();
-                showToast(copy[state.lang].formPending);
+            link.addEventListener('click', function() {
+                link.href = state.lang === 'vi' ? 'mailto:huymaeco@gmail.com?subject=%C4%90%C4%83ng%20k%C3%BD%20kho%C3%A1%20Control%20Your%20AI%20Mind&body=G%C3%B3i%20%28T%E1%BB%B1%20h%E1%BB%8Dc%20500k%20/%20Guide%20%2B%20call%201000k%20/%20Training%20theo%20v%E1%BA%A5n%20%C4%91%E1%BB%81%202000k%29%3A%20%0A%0AV%E1%BA%A5n%20%C4%91%E1%BB%81%20%C4%91ang%20g%E1%BA%B7p%3A%20%0A%0AC%C3%B4ng%20c%E1%BB%A5%20%C4%91ang%20d%C3%B9ng%3A%20%0A' : 'mailto:huymaeco@gmail.com?subject=Control%20Your%20AI%20Mind%3A%20enrollment&body=Plan%20%28Self-paced%20500k%20/%20Guided%201000k%20/%20Tailored%202000k%29%3A%20%0A%0AThe%20problem%20I%20am%20facing%3A%20%0A%0AWhat%20I%20use%20now%3A%20%0A';
             });
         });
 

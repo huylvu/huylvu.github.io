@@ -1,192 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Map Gallery — Huy Le Vu</title>
-    <link rel="stylesheet" href="/style.css">
-    <link rel="stylesheet" href="/gallery.css">
-</head>
-<body class="gallery-page">
-    <header class="gallery-header">
-        <a href="/" class="back-link">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M19 12H5M12 19l-7-7 7-7"/>
-            </svg>
-            Back to Home
-        </a>
-        <h1>Map Gallery</h1>
-        <p>A collection of cartographic visualizations</p>
-    </header>
-
-    <main class="gallery">
-        <article class="gallery-item" data-index="0">
-            <img src="/other/map/image/japan_climate.jpeg" alt="Japan Climate Map">
-            <div class="info">
-                <h2 class="title">Japan Climate Map</h2>
-                <p class="description">Climate classification and temperature distribution across the Japanese archipelago.</p>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Maps of Vietnam and elsewhere collected by Huy Le Vu.">
+        <meta name="author" content="Huy Le Vu">
+        <link rel="canonical" href="https://huylvu.github.io/other/map/">
+        <meta property="og:title" content="Maps — Huy Le Vu">
+        <meta property="og:description" content="Maps of Vietnam and elsewhere collected by Huy Le Vu.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://huylvu.github.io/other/map/">
+        <meta property="og:image" content="https://huylvu.github.io/site/share.jpg">
+        <meta property="og:site_name" content="Huy Le Vu">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Maps — Huy Le Vu">
+        <meta name="twitter:description" content="Maps of Vietnam and elsewhere collected by Huy Le Vu.">
+        <meta name="darkreader-lock">
+        <title>Maps — Huy Le Vu</title>
+        <link rel="icon" type="image/jpeg" href="/avt.jpg">
+        <link rel="stylesheet" type="text/css" href="/style.css?v=20261223">
+        <link rel="stylesheet" type="text/css" href="/site/site.css?v=21">
+        <script>(function(){var s=null;try{s=localStorage.getItem('theme')}catch(e){}if(s==='dark'||(!s&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')})();</script>
+    </head>
+    <body class="site">
+        <header class="mast" data-mast data-head="21" data-side="R">
+            <canvas id="crowd" aria-hidden="true"></canvas>
+            <nav class="bar" aria-label="Main"><a href="/">Huy Le Vu</a><a href="/research/">Research</a><a href="/blog/">Blog</a><a href="/cv/">CV</a><button id="theme" type="button">Dark</button></nav>
+            <div class="title"><h1>Maps</h1><p>Maps of Vietnam, and a few favourites from elsewhere.</p></div>
+        </header>
+        <main class="sheet wide">
+            <div class="shots">
+            <figure class="shot" data-images="[{&quot;src&quot;: &quot;/other/map/image/web/vn_train.webp&quot;, &quot;alt&quot;: &quot;Vietnam Railway Network&quot;}]">
+                <button type="button" aria-label="Open Vietnam Railway Network"><img src="/other/map/image/web/vn_train-s.webp" alt="Vietnam Railway Network" loading="lazy"></button>
+                <figcaption><h2>Vietnam Railway Network</h2><p class="full">Comprehensive visualization of Vietnam&#x27;s railway infrastructure and connections.</p></figcaption>
+            </figure>
+            <figure class="shot" data-images="[{&quot;src&quot;: &quot;/other/map/image/web/vn_fire.webp&quot;, &quot;alt&quot;: &quot;Vietnam Fire Incidents&quot;}]">
+                <button type="button" aria-label="Open Vietnam Fire Incidents"><img src="/other/map/image/web/vn_fire-s.webp" alt="Vietnam Fire Incidents" loading="lazy"></button>
+                <figcaption><h2>Vietnam Fire Incidents</h2><p class="full">Geospatial analysis of fire incident distribution and hotspots across Vietnam.</p></figcaption>
+            </figure>
+            <figure class="shot" data-images="[{&quot;src&quot;: &quot;/other/map/image/web/vn_drowning.webp&quot;, &quot;alt&quot;: &quot;Vietnam Drowning Incidents&quot;}]">
+                <button type="button" aria-label="Open Vietnam Drowning Incidents"><img src="/other/map/image/web/vn_drowning-s.webp" alt="Vietnam Drowning Incidents" loading="lazy"></button>
+                <figcaption><h2>Vietnam Drowning Incidents</h2><p class="full">Spatial mapping of drowning incidents for risk assessment and prevention planning.</p></figcaption>
+            </figure>
+            <figure class="shot" data-images="[{&quot;src&quot;: &quot;/other/map/image/web/vn_opendata.webp&quot;, &quot;alt&quot;: &quot;Vietnam Open Data&quot;}]">
+                <button type="button" aria-label="Open Vietnam Open Data"><img src="/other/map/image/web/vn_opendata-s.webp" alt="Vietnam Open Data" loading="lazy"></button>
+                <figcaption><h2>Vietnam Open Data</h2><p class="full">Open data visualization showcasing publicly available geographic information.</p></figcaption>
+            </figure>
+            <figure class="shot" data-images="[{&quot;src&quot;: &quot;/other/map/image/web/vn_contour.webp&quot;, &quot;alt&quot;: &quot;Vietnam Contour Map&quot;}]">
+                <button type="button" aria-label="Open Vietnam Contour Map"><img src="/other/map/image/web/vn_contour-s.webp" alt="Vietnam Contour Map" loading="lazy"></button>
+                <figcaption><h2>Vietnam Contour Map</h2><p class="full">Elevation contour lines revealing the topographic relief of Vietnam.</p></figcaption>
+            </figure>
+            <figure class="shot" data-images="[{&quot;src&quot;: &quot;/other/map/image/web/vn_topo.webp&quot;, &quot;alt&quot;: &quot;Vietnam Topographic Map&quot;}]">
+                <button type="button" aria-label="Open Vietnam Topographic Map"><img src="/other/map/image/web/vn_topo-s.webp" alt="Vietnam Topographic Map" loading="lazy"></button>
+                <figcaption><h2>Vietnam Topographic Map</h2><p class="full">Detailed topographic representation showing terrain features and elevations.</p></figcaption>
+            </figure>
+            <figure class="shot" data-images="[{&quot;src&quot;: &quot;/other/map/image/web/japan_climate.webp&quot;, &quot;alt&quot;: &quot;Japan Climate Map&quot;}]">
+                <button type="button" aria-label="Open Japan Climate Map"><img src="/other/map/image/web/japan_climate-s.webp" alt="Japan Climate Map" loading="lazy"></button>
+                <figcaption><h2>Japan Climate Map</h2><p class="full">Climate classification and temperature distribution across the Japanese archipelago.</p></figcaption>
+            </figure>
+            <figure class="shot" data-images="[{&quot;src&quot;: &quot;/other/map/image/web/france_population.webp&quot;, &quot;alt&quot;: &quot;France Population Density&quot;}]">
+                <button type="button" aria-label="Open France Population Density"><img src="/other/map/image/web/france_population-s.webp" alt="France Population Density" loading="lazy"></button>
+                <figcaption><h2>France Population Density</h2><p class="full">Population density visualization showing urban concentration patterns in France.</p></figcaption>
+            </figure>
+            <figure class="shot" data-images="[{&quot;src&quot;: &quot;/other/map/image/web/brazil_chorolepth.webp&quot;, &quot;alt&quot;: &quot;Brazil Choropleth Map&quot;}]">
+                <button type="button" aria-label="Open Brazil Choropleth"><img src="/other/map/image/web/brazil_chorolepth-s.webp" alt="Brazil Choropleth Map" loading="lazy"></button>
+                <figcaption><h2>Brazil Choropleth</h2><p class="full">Statistical choropleth map displaying regional data distribution across Brazilian states.</p></figcaption>
+            </figure>
+            <figure class="shot" data-images="[{&quot;src&quot;: &quot;/other/map/image/web/iberia_landcover.webp&quot;, &quot;alt&quot;: &quot;Iberia Landcover&quot;}]">
+                <button type="button" aria-label="Open Iberia Landcover"><img src="/other/map/image/web/iberia_landcover-s.webp" alt="Iberia Landcover" loading="lazy"></button>
+                <figcaption><h2>Iberia Landcover</h2><p class="full">Land use and vegetation coverage mapping of the Iberian Peninsula.</p></figcaption>
+            </figure>
             </div>
-        </article>
-
-        <article class="gallery-item" data-index="1">
-            <img src="/other/map/image/france_population.jpeg" alt="France Population Density">
-            <div class="info">
-                <h2 class="title">France Population Density</h2>
-                <p class="description">Population density visualization showing urban concentration patterns in France.</p>
-            </div>
-        </article>
-
-        <article class="gallery-item" data-index="2">
-            <img src="/other/map/image/brazil_chorolepth.jpeg" alt="Brazil Choropleth Map">
-            <div class="info">
-                <h2 class="title">Brazil Choropleth</h2>
-                <p class="description">Statistical choropleth map displaying regional data distribution across Brazilian states.</p>
-            </div>
-        </article>
-
-        <article class="gallery-item" data-index="3">
-            <img src="/other/map/image/iberia_landcover.jpeg" alt="Iberia Landcover">
-            <div class="info">
-                <h2 class="title">Iberia Landcover</h2>
-                <p class="description">Land use and vegetation coverage mapping of the Iberian Peninsula.</p>
-            </div>
-        </article>
-
-        <article class="gallery-item" data-index="4">
-            <img src="/other/map/image/vn_train.jpg" alt="Vietnam Railway Network">
-            <div class="info">
-                <h2 class="title">Vietnam Railway Network</h2>
-                <p class="description">Comprehensive visualization of Vietnam's railway infrastructure and connections.</p>
-            </div>
-        </article>
-
-        <article class="gallery-item" data-index="5">
-            <img src="/other/map/image/vn_fire.jpg" alt="Vietnam Fire Incidents">
-            <div class="info">
-                <h2 class="title">Vietnam Fire Incidents</h2>
-                <p class="description">Geospatial analysis of fire incident distribution and hotspots across Vietnam.</p>
-            </div>
-        </article>
-
-        <article class="gallery-item" data-index="6">
-            <img src="/other/map/image/vn_drowning.jpg" alt="Vietnam Drowning Incidents">
-            <div class="info">
-                <h2 class="title">Vietnam Drowning Incidents</h2>
-                <p class="description">Spatial mapping of drowning incidents for risk assessment and prevention planning.</p>
-            </div>
-        </article>
-
-        <article class="gallery-item" data-index="7">
-            <img src="/other/map/image/vn_opendata.jpg" alt="Vietnam Open Data">
-            <div class="info">
-                <h2 class="title">Vietnam Open Data</h2>
-                <p class="description">Open data visualization showcasing publicly available geographic information.</p>
-            </div>
-        </article>
-
-        <article class="gallery-item" data-index="8">
-            <img src="/other/map/image/vn_contour.png" alt="Vietnam Contour Map">
-            <div class="info">
-                <h2 class="title">Vietnam Contour Map</h2>
-                <p class="description">Elevation contour lines revealing the topographic relief of Vietnam.</p>
-            </div>
-        </article>
-
-        <article class="gallery-item" data-index="9">
-            <img src="/other/map/image/vn_topo.png" alt="Vietnam Topographic Map">
-            <div class="info">
-                <h2 class="title">Vietnam Topographic Map</h2>
-                <p class="description">Detailed topographic representation showing terrain features and elevations.</p>
-            </div>
-        </article>
-    </main>
-
-    <!-- Lightbox -->
-    <div class="lightbox" id="lightbox">
-        <button class="lightbox-close" aria-label="Close"></button>
-        <button class="lightbox-nav prev" aria-label="Previous">
-            <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
-        </button>
-        <button class="lightbox-nav next" aria-label="Next">
-            <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
-        </button>
-        <div class="lightbox-content">
-            <img id="lightbox-img" src="" alt="">
-            <div class="lightbox-info">
-                <h3 class="title" id="lightbox-title"></h3>
-                <p class="description" id="lightbox-desc"></p>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        const lightbox = document.getElementById('lightbox');
-        const lightboxImg = document.getElementById('lightbox-img');
-        const lightboxTitle = document.getElementById('lightbox-title');
-        const lightboxDesc = document.getElementById('lightbox-desc');
-        const galleryItems = document.querySelectorAll('.gallery-item');
-        const closeBtn = document.querySelector('.lightbox-close');
-        const prevBtn = document.querySelector('.lightbox-nav.prev');
-        const nextBtn = document.querySelector('.lightbox-nav.next');
-
-        let currentIndex = 0;
-        const totalItems = galleryItems.length;
-
-        function getItemData(index) {
-            const item = galleryItems[index];
-            return {
-                src: item.querySelector('img').src,
-                alt: item.querySelector('img').alt,
-                title: item.querySelector('.title').textContent,
-                description: item.querySelector('.description').textContent
-            };
-        }
-
-        function openLightbox(index) {
-            currentIndex = index;
-            const data = getItemData(index);
-            lightboxImg.src = data.src;
-            lightboxImg.alt = data.alt;
-            lightboxTitle.textContent = data.title;
-            lightboxDesc.textContent = data.description;
-            lightbox.classList.add('active');
-            document.body.style.overflow = 'hidden';
-            requestAnimationFrame(() => lightbox.classList.add('show'));
-        }
-
-        function closeLightbox() {
-            lightbox.classList.remove('show');
-            document.body.style.overflow = '';
-            setTimeout(() => lightbox.classList.remove('active'), 300);
-        }
-
-        function navigate(direction) {
-            currentIndex = (currentIndex + direction + totalItems) % totalItems;
-            const data = getItemData(currentIndex);
-            lightboxImg.src = data.src;
-            lightboxImg.alt = data.alt;
-            lightboxTitle.textContent = data.title;
-            lightboxDesc.textContent = data.description;
-        }
-
-        galleryItems.forEach((item, index) => {
-            item.addEventListener('click', () => openLightbox(index));
-        });
-
-        closeBtn.addEventListener('click', closeLightbox);
-        prevBtn.addEventListener('click', (e) => { e.stopPropagation(); navigate(-1); });
-        nextBtn.addEventListener('click', (e) => { e.stopPropagation(); navigate(1); });
-
-        lightbox.addEventListener('click', (e) => {
-            if (e.target === lightbox) closeLightbox();
-        });
-
-        document.addEventListener('keydown', (e) => {
-            if (!lightbox.classList.contains('active')) return;
-            if (e.key === 'Escape') closeLightbox();
-            if (e.key === 'ArrowLeft') navigate(-1);
-            if (e.key === 'ArrowRight') navigate(1);
-        });
-    </script>
-</body>
+        </main>
+        <footer class="end"><a href="/">Huy Le Vu</a><a href="/research/">Research</a><a href="/blog/">Blog</a><a href="/cv/">CV</a><a href="mailto:huymaeco@gmail.com">huymaeco@gmail.com</a></footer>
+        <script src="/site/crowd.js?v=15"></script>
+        <script src="/site/site.js?v=13"></script>
+        <script src="/site/gallery.js?v=1"></script>
+    </body>
 </html>

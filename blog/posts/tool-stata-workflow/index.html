@@ -10,14 +10,17 @@
         <meta property="og:description" content="Project structure, master do-file, logging and reproducibility.">
         <meta property="og:type" content="article">
         <meta property="og:url" content="https://huylvu.github.io/blog/posts/tool-stata-workflow/">
-        <meta property="og:image" content="https://huylvu.github.io/avt.jpg">
+        <meta property="og:image" content="https://huylvu.github.io/site/share.jpg">
         <meta property="og:site_name" content="Huy Le Vu">
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="A Lightweight Stata Workflow for Research — Huy Le Vu">
         <meta name="twitter:description" content="Project structure, master do-file, logging and reproducibility.">
+        <meta name="darkreader-lock">
         <title>A Lightweight Stata Workflow for Research — Huy Le Vu</title>
         <link rel="icon" type="image/jpeg" href="/avt.jpg">
-        <link rel="stylesheet" type="text/css" href="/style.css?v=20260718">
+        <link rel="stylesheet" type="text/css" href="/style.css?v=20261223">
+        <link rel="stylesheet" type="text/css" href="/site/site.css?v=21">
+        <script>(function(){var s=null;try{s=localStorage.getItem('theme')}catch(e){}if(s==='dark'||(!s&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')})();</script>
         <meta property="article:published_time" content="2025-01-01">
         <script type="application/ld+json">
 {
@@ -36,15 +39,17 @@
 }
         </script>
     </head>
-    <body>
-        <main class="main-wrapper">
-            <div class="main-col">
-                <article class="papers-block">
-                    <header class="post-header">
-                        <h1 class="papers-title">A Lightweight Stata Workflow for Research</h1>
-                        <div class="post-meta"><time datetime="2025-01-01">2025-01-01</time></div>
-                    </header>
-                    <div class="post-content"><p>When we start using Stata—or any software—we often postpone setting up a clean folder and file structure. Most people only think about organizing code and data at the very end, or when a coauthor asks for replication files. That is exactly what we want to avoid.</p>
+    <body class="site">
+        <header class="mast low" data-mast data-head="27" data-side="R">
+            <canvas id="crowd" aria-hidden="true"></canvas>
+            <nav class="bar" aria-label="Main"><a href="/">Huy Le Vu</a><a href="/research/">Research</a><a href="/blog/">Blog</a><a href="/cv/">CV</a><button id="theme" type="button">Dark</button></nav>
+
+        </header>
+        <main class="prose">
+            <article>
+                <h1 class="post-h1">A Lightweight Stata Workflow for Research</h1>
+                <time class="post-date" datetime="2025-01-01">1 January 2025</time>
+                <div class="post-content"><p>When we start using Stata—or any software—we often postpone setting up a clean folder and file structure. Most people only think about organizing code and data at the very end, or when a coauthor asks for replication files. That is exactly what we want to avoid.</p>
 <p>Workflow management is critical. Setting up folders should be one of the first steps; otherwise you will waste time later figuring out what you did, where the latest code lives, and which files are the authoritative ones. A good litmus test: when you open an old project, you should immediately understand the purpose of each folder and file. This guide covers practical workflow principles. It is not about Stata syntax per se, but about organizing code and related assets. While Stata examples are used here, the workflow tips generalize to any language or tool. These are not rigid rules, but helpful best practices to get your research projects organized.</p>
 <p>This guide has six parts:</p>
 <ul>
@@ -232,12 +237,11 @@ _ID==46          // North Mariana Islands
 </code></pre>
 <p>Add brief comments so future-you does not need to reverse engineer IDs.</p>
 </div>
-                    <nav class="back-row" aria-label="Blog navigation">
-                        <a class="back-link" href="/blog/">&larr; Back to blog</a>
-                        <a class="back-link" href="/">Back to homepage</a>
-                    </nav>
-                </article>
-            </div>
+            </article>
+            <nav class="post-nav" aria-label="Blog navigation"><a href="/blog/">All notes</a></nav>
         </main>
+        <footer class="end"><a href="/">Huy Le Vu</a><a href="/research/">Research</a><a href="/blog/">Blog</a><a href="/cv/">CV</a><a href="mailto:huymaeco@gmail.com">huymaeco@gmail.com</a></footer>
+        <script src="/site/crowd.js?v=15"></script>
+        <script src="/site/site.js?v=13"></script>
     </body>
 </html>
