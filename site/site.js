@@ -22,7 +22,7 @@
     addEventListener('keydown', function (e) { if (e.key === 'Escape') goBack(); });
     document.querySelectorAll('.who, .doors a').forEach(function (a) { a.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); from = e.detail ? null : a; var t = document.querySelector(a.hash), h = t.querySelector('h2'); jump(t, true); h.tabIndex = -1; h.focus({ preventScroll: true }); }); });
     /* the browser's own Back and Forward buttons do the same */
-    addEventListener('popstate', function () { var t = location.hash && document.querySelector(location.hash); jump(secs.indexOf(t) >= 0 ? t : secs[0]); });
+    addEventListener('popstate', function () { var t = location.hash && document.querySelector(location.hash); t = t && t.closest('.scene'); jump(secs.indexOf(t) >= 0 ? t : secs[0]); });
     /* clicking the crowd, anywhere outside the text, also steps back */
     document.querySelector('main').addEventListener('click', function (e) { if (cur !== secs[0] && !e.target.closest('.scene > div') && !String(getSelection())) goBack(); });
   }

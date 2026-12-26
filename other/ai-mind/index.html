@@ -68,6 +68,8 @@ a{color:inherit}
 .brand{display:flex; align-items:center; gap:8px; font-weight:700; letter-spacing:.08em; text-decoration:none; font-size:12px}
 .brand .ast{color:var(--clay); display:inline-block; transition:transform .6s var(--ease); font-size:15px}
 .brand:hover .ast{transform:rotate(180deg)}
+.site-back{font-weight:700; color:inherit; border-color:currentColor}
+@media(max-width:640px){ .topbar .brand{font-size:0; gap:0} .topbar .tb-btn{padding:6px 8px} }
 .tb-right{margin-left:auto; display:flex; gap:8px; align-items:center}
 .tb-btn{
   border:1px solid var(--bd); border-radius:8px; padding:6px 11px; font-family:var(--mono);
@@ -427,6 +429,7 @@ a{color:inherit}
 <body>
 
 <header class="topbar" id="topbar">
+  <a class="tb-btn site-back" href="/#builds">← Back</a>
   <a class="brand" href="./" id="brandLink"><span class="ast" id="brandAst">✱</span> CONTROL YOUR AI MIND</a>
   <div class="tb-right">
     <button class="tb-btn role-chip tb-hide" id="roleChip" data-i18n="" hidden></button>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Hydropower, coal, gas, solar, wind, power lines and substations in Vietnam, one point for each.">
+        <meta name="author" content="Huy Le Vu">
+        <link rel="canonical" href="https://huylvu.github.io/projects/grid/">
+        <meta property="og:title" content="Vietnam’s power grid in points — Huy Le Vu">
+        <meta property="og:description" content="Hydropower, coal, gas, solar, wind, power lines and substations in Vietnam, one point for each.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://huylvu.github.io/projects/grid/">
+        <meta property="og:image" content="https://huylvu.github.io/site/share.jpg">
+        <meta property="og:site_name" content="Huy Le Vu">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Vietnam’s power grid in points — Huy Le Vu">
+        <meta name="twitter:description" content="Hydropower, coal, gas, solar, wind, power lines and substations in Vietnam, one point for each.">
+        <meta name="darkreader-lock">
+        <title>Vietnam’s power grid in points — Huy Le Vu</title>
+        <link rel="icon" type="image/jpeg" href="/avt.jpg">
+        <link rel="stylesheet" type="text/css" href="/projects/lines.css?v=8">
+    </head>
+    <body class="lines">
+        <header class="top"><a class="back" href="/#builds">← Back to projects</a><a href="/">Huy Le Vu</a></header>
+        <main>
+            <section class="map" data-src="/projects/grid/data.json">
+                <noscript><img src="/projects/grid/still.webp" alt="Map of Vietnam drawn as points: power plants, power lines and substations"></noscript>
+                <canvas role="img" aria-label="Map of Vietnam drawn as points: power plants, power lines and substations"></canvas>
+                <div class="name"><h1>Vietnam’s power grid in points</h1><div aria-live="polite"><h2></h2><p></p></div></div>
+                <div class="pick" role="group" aria-label="Layers"></div>
+            </section>
+            <section class="about">
+                <h2>How to read it</h2>
+                <div><p>Each circle is a power plant in operation. The bigger the circle, the more it can produce. Point at a circle, or tap it, to see its name. Drag the map to turn it.</p><p>Power lines are drawn as one dot every 3 km or so, in the colour of the highest voltage there. OpenStreetMap is not complete, so some lines and substations are missing.</p></div>
+                <h2>Explore</h2>
+                <p>The <a href="/other/energy-checking/">Vietnam Grid Atlas</a> shows the same plants, lines and substations on a map you can zoom into.</p>
+                <h2>Sources</h2>
+                <p>Power plants: <a href="https://globalenergymonitor.org/projects/global-integrated-power-tracker/">Global Integrated Power Tracker</a>, Global Energy Monitor, March 2026. Lines and substations: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Hoàng Sa and Trường Sa are drawn as grey marks, not to size, with no values.</p>
+                <p class="nav"><a class="back" href="/#builds">← Back to projects</a><a href="/other/energy-checking/">Open the Grid Atlas</a><a href="/projects/vietnam/">See Vietnam like this</a></p>
+            </section>
+        </main>
+        <script type="application/json" id="layers">[{"id":"hydro","name":"Hydropower","note":"115 plants, 18.0 GW, in the mountains","colors":"#9cc6ea #5aa2ee #2b6fe6 #1f45b8 #17235e"},{"id":"coal","name":"Coal","note":"25 plants, 27.7 GW, from Quảng Ninh to the Mekong Delta","colors":"#bdb8b4 #98908c #6d625f #433a3b #17131a"},{"id":"gas","name":"Gas and oil","note":"10 plants, 9.8 GW, all in the south","colors":"#e6b9a6 #f08a6a #e8505b #b52f78 #5b1f6e"},{"id":"solar","name":"Solar","note":"1,151 projects, 16.4 GW, mostly in the south. Most are under 5 MW","colors":"#e2cf8a #f2bb35 #f28a1f #e0482a #8f2140"},{"id":"wind","name":"Wind","note":"82 plants, 7.1 GW, mostly in the Central Highlands, the south and Quảng Trị","colors":"#a3cfc2 #54c9ae #21a5c0 #2f62d8 #4a35c4"},{"id":"lines","name":"Power lines","note":"About 31,500 km of lines on OpenStreetMap, coloured by voltage","colors":"#a8cf9a #63b85a #2a9160 #14604f #0d3038"},{"id":"substations","name":"Substations","note":"1,369 substations on OpenStreetMap, coloured by voltage","colors":"#dfb2d6 #d676c4 #b63fb4 #7a2a9c #351a5c"},{"id":"all","name":"Everything","note":"1,383 plants, 78.9 GW, with the lines and substations","colors":"#8f9a97 #111111","parts":["lines","substations","solar","hydro","wind","coal","gas"]}]</script>
+
+        <script src="/projects/lines.js?v=6"></script>
+    </body>
+</html>

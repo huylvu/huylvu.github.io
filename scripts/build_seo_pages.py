@@ -56,21 +56,21 @@ def page_head(*, title: str, description: str, canonical: str, page_type: str = 
         <title>{esc(title)}</title>
         <link rel="icon" type="image/jpeg" href="/avt.jpg">
         <link rel="stylesheet" type="text/css" href="/style.css?v=20261223">
-        <link rel="stylesheet" type="text/css" href="/site/site.css?v=21">
+        <link rel="stylesheet" type="text/css" href="/site/site.css?v=25">
         <script>(function(){{var s=null;try{{s=localStorage.getItem('theme')}}catch(e){{}}if(s==='dark'||(!s&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark')}})();</script>"""
 
 
 END = """        <footer class="end"><a href="/">Huy Le Vu</a><a href="/research/">Research</a><a href="/blog/">Blog</a><a href="/cv/">CV</a><a href="mailto:huymaeco@gmail.com">huymaeco@gmail.com</a></footer>
         <script src="/site/crowd.js?v=15"></script>
-        <script src="/site/site.js?v=13"></script>"""
+        <script src="/site/site.js?v=14"></script>"""
 
 
-def mast(title: str, sub: str, head: int, low: bool = False, extra: str = "") -> str:
+def mast(title: str, sub: str, head: int, low: bool = False, extra: str = "", back: str = "/") -> str:
     """Masthead: the same crowd as the homepage, held on one person."""
     inner = "" if low else f'<div class="title"><h1>{esc(title)}</h1><p>{esc(sub)}</p>{extra}</div>'
     return f"""        <header class="mast{' low' if low else ''}" data-mast data-head="{head}" data-side="R">
             <canvas id="crowd" aria-hidden="true"></canvas>
-            <nav class="bar" aria-label="Main"><a href="/">Huy Le Vu</a><a href="/research/">Research</a><a href="/blog/">Blog</a><a href="/cv/">CV</a><button id="theme" type="button">Dark</button></nav>
+            <nav class="bar" aria-label="Main"><a class="to" href="{back}">← Back</a><a class="me" href="/">Huy Le Vu</a><a href="/research/">Research</a><a href="/blog/">Blog</a><a href="/cv/">CV</a><button id="theme" type="button">Dark</button></nav>
             {inner}
         </header>"""
 
@@ -271,7 +271,7 @@ def simple_page(path: str, title: str, sub: str, description: str, head: int, bo
 {page_head(title=f'{title} — Huy Le Vu', description=description, canonical=f'{BASE_URL}/{path}/')}
     </head>
     <body class="site">
-{mast(title, sub, head)}
+{mast(title, sub, head, back="/#builds")}
         <main class="sheet wide">
 {body}
         </main>
@@ -310,25 +310,36 @@ def build_galleries() -> None:
     simple_page("other/app", "Apps", "Research tools, trackers and a few side projects.", "Apps and interactive research tools by Huy Le Vu.", 26, "\n".join(rows))
 
 
+STORIES = {
+    "tobacco": ("Asking 414 shops — Huy Le Vu", "What a pack of cigarettes cost in Vietnam before a new tax: a survey of 414 shops in Hanoi and Ho Chi Minh City, told in pictures and maps."),
+    "asean": ("When people stop moving — Huy Le Vu", "What happened to the exports of ten Southeast Asian countries during the COVID-19 pandemic, and which government measures went with more trade, told in pictures and maps."),
+    "vietnam": ("Vietnam in lines — Huy Le Vu", "Elevation, typhoons, dams, wind turbines, earthquakes, places of worship, four seasons of temperature and rain, and air quality since 1998 in Vietnam, drawn as lines."),
+    "grid": ("Vietnam’s power grid in points — Huy Le Vu", "Hydropower, coal, gas, solar, wind, power lines and substations in Vietnam, one point for each."),
+}
+LINES = ("vietnam", "grid")  # line maps: projects/lines.css with ridges.js (vietnam) or lines.js (grid), data from scripts/build_lines_data.py
+
+
 def build_projects() -> None:
     """One scroll story per project, text in scripts/pages/. Drafts that are not in the repo yet are skipped."""
     pages = ROOT / "scripts/pages"
-    if not (pages / "tobacco.html").exists():
-        return
-    body = (pages / "tobacco.html").read_text(encoding="utf-8")
-    for part in (pages / "tobacco").iterdir():
-        body = body.replace("{" + part.name + "}", part.read_text(encoding="utf-8"))
-    head = page_head(title="Asking 414 shops — Huy Le Vu", description="What a pack of cigarettes cost in Vietnam before a new tax: a survey of 414 shops in Hanoi and Ho Chi Minh City, told in pictures and maps.", canonical=f"{BASE_URL}/projects/tobacco/")
-    head = "\n".join(line for line in head.split("\n") if 'rel="stylesheet"' not in line and "<script>" not in line)
-    write_output(ROOT / "projects/tobacco/index.html", f"""<!DOCTYPE html>
+    for name, (title, description) in STORIES.items():
+        if not (pages / f"{name}.html").exists():
+            continue
+        body = (pages / f"{name}.html").read_text(encoding="utf-8")
+        for part in (pages / name).iterdir() if (pages / name).is_dir() else ():
+            body = body.replace("{" + part.name + "}", part.read_text(encoding="utf-8"))
+        head = page_head(title=title, description=description, canonical=f"{BASE_URL}/projects/{name}/")
+        head = "\n".join(line for line in head.split("\n") if 'rel="stylesheet"' not in line and "<script>" not in line)
+        css, js = ("lines.css?v=8", "ridges.js?v=8" if name == "vietnam" else "lines.js?v=6") if name in LINES else ("story.css?v=5", "story.js?v=3")
+        write_output(ROOT / f"projects/{name}/index.html", f"""<!DOCTYPE html>
 <html lang="en">
     <head>
 {head}
-        <link rel="stylesheet" type="text/css" href="/projects/story.css?v=1">
+        <link rel="stylesheet" type="text/css" href="/projects/{css}">
     </head>
-    <body class="story">
+    <body class="{css.split(".")[0]}">
 {body}
-        <script src="/projects/story.js?v=1"></script>
+        <script src="/projects/{js}"></script>
     </body>
 </html>
 """)
@@ -365,7 +376,7 @@ def build_blog() -> list[dict[str, object]]:
         </script>
     </head>
     <body class="site">
-{mast("", "", 27, low=True)}
+{mast("", "", 27, low=True, back="/blog/")}
         <main class="prose">
             <article>
                 <h1 class="post-h1">{esc(post['title'])}</h1>
@@ -460,6 +471,10 @@ def build_sitemap(posts: list[dict[str, object]]) -> None:
         "/cv/",
         "/blog/",
         *(f"/blog/posts/{post['slug']}/" for post in posts),
+        "/projects/vietnam/",
+        "/projects/tobacco/",
+        "/projects/asean/",
+        "/projects/grid/",
         "/other/ai-mind/",
         "/other/ai-mind/hub.html",
         "/other/ai-mind/studio/",
