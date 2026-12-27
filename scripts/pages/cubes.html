@@ -1,0 +1,71 @@
+        <header class="top"><a class="back" href="/#builds">← Back to projects</a><a href="/">Huy Le Vu</a></header>
+        <main>
+            <section class="map" data-src="/api/vietnam/v1/cells.json" data-places="/api/vietnam/v1/provinces.json">
+                <canvas role="img" aria-label="Map of Vietnam built from small cubes, one column for each square of 10 by 10 km, higher where there is more of something"></canvas>
+                <div class="name"><h2></h2></div>
+                <span class="isle">Hoàng Sa</span><span class="isle">Trường Sa</span><div class="tip" hidden></div>
+                <div class="foot"><p class="note"></p><div class="groups" role="group" aria-label="Groups of layers"></div><div class="pick" role="group" aria-label="Layers"></div></div>
+            </section>
+            <section class="about">
+                <h2>How to read it</h2>
+                <div><p>Each column is a square of about 10 by 10 km. Where there is more of something, the column is higher and changes colour. Point at a column, or tap it, to read its value. Drag the map to turn it. The film shows nine layers; the groups below the map hold 24 more.</p><p>Each layer has its own scale. In most layers heights are compressed so that smaller places still show, and the few highest squares share one height; the value you read is always the real one. Rain is drawn from the driest square, not from zero. The squares of Hoàng Sa and Trường Sa have values for typhoons and night lights and are grey in the other layers. They show where the islands are, not their size.</p><p>Fires are what a satellite sees, including farm burning. Rice and coffee are estimates for 2020, and the rice total, 6.6 million hectares, is lower than official figures. Each wind farm is drawn at one point, although its turbines cover a wider area, and some positions are approximate.</p><p>Land cover comes from satellite images at 10 m. It separates cropland, trees, buildings, water and mangrove, but it cannot tell one crop from another, and it counts rubber and most other tree crops as trees. Tree cover lost includes the harvest of planted forest, and it counts loss under any canopy, so the total, 5.5 million hectares since 2001, is higher than the one on Global Forest Watch. Hospitals, places of worship, cafés, dams and substations are only those on OpenStreetMap: a square with none may simply not be mapped yet.</p></div>
+                <h2>Data API</h2>
+                <div><p>The film reads the same files that you can use. They are plain JSON, with no key and no sign-up. There are 41 layers: the 33 on this page, and temperature and rain for each season.</p>
+<ul class="ends">
+<li><a href="/api/vietnam/v1/index.json">/api/vietnam/v1/index.json</a> Layers, units, sources and licences</li>
+<li><a href="/api/vietnam/v1/provinces.json">/api/vietnam/v1/provinces.json</a> All 34 provinces, all layers</li>
+<li><a href="/api/vietnam/v1/provinces/79.json">/api/vietnam/v1/provinces/79.json</a> One province; 79 is Hồ Chí Minh City</li>
+<li><a href="/api/vietnam/v1/layers/rice.json">/api/vietnam/v1/layers/rice.json</a> One layer: longitude, latitude, value</li>
+<li><a href="/api/vietnam/v1/cells.json">/api/vietnam/v1/cells.json</a> Every square, all layers</li>
+<li><a href="/api/vietnam/v1/series/pm25.json">/api/vietnam/v1/series/pm25.json</a> Fine dust by province, each year from 1998 to 2025</li>
+</ul>
+<pre># Python
+import pandas as pd
+url = "https://huylvu.github.io/api/vietnam/v1/"
+df = pd.read_json(url + "provinces.json", dtype={"code": str})
+
+# R
+url &lt;- "https://huylvu.github.io/api/vietnam/v1/"
+df &lt;- jsonlite::fromJSON(paste0(url, "provinces.json"))</pre></div>
+                <h2>Sources</h2>
+                <p>People: <a href="https://www.worldpop.org/">WorldPop</a> R2025A, 2025. Fires: <a href="https://firms.modaps.eosdis.nasa.gov/country/">NASA FIRMS</a>, VIIRS, mean of 2022 to 2025. Rain: <a href="https://www.climatologylab.org/terraclimate.html">TerraClimate</a>, 2016 to 2025. Typhoons: <a href="https://www.ncei.noaa.gov/products/international-best-track-archive">IBTrACS</a>, 1980 to 2025, winds of 34 knots or more. Rice and coffee: <a href="https://doi.org/10.6084/m9.figshare.22491997.v9">CROPGRIDS</a> v1.08, 2020. Earthquakes: <a href="https://earthquake.usgs.gov/earthquakes/search/">USGS</a>. Power plants: <a href="https://globalenergymonitor.org/projects/global-integrated-power-tracker/">Global Energy Monitor</a>, March 2026, as in <a href="/projects/grid/">the power grid map</a>. Night lights: <a href="https://doi.org/10.6084/m9.figshare.9828827.v10">Li et al.</a>, 2024. Land cover: <a href="https://esa-worldcover.org/">ESA WorldCover</a>, 2021. Tree cover lost: <a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html">Hansen et al.</a>, 2001 to 2025. Industrial zones: <a href="https://doi.org/10.7802/2762">Tafese, Lay and Tran</a>. Temperature is also from TerraClimate. The index file gives the source and licence of every layer.</p><p>Power lines, substations, data centres, railways, dams, golf courses, hospitals, places of worship and cafés: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL.</p>
+                <h2>Style</h2>
+                <p>After <a href="https://x.com/zxckjp/status/2136948140297330742">a film of the United States</a> by ZackP at Westkite.</p>
+                <p class="nav"><a class="back" href="/#builds">← Back to projects</a><a href="/projects/vietnam/">See Vietnam in lines</a></p>
+            </section>
+        </main>
+        <script type="application/json" id="layers">{"groups":["People","Climate","Nature","Farming","Energy","Places"],"layers":[
+{"id":"population","group":"People","name":"Population","unit":"people","note":"People in each square of 10 by 10 km, 2025","gamma":0.5,"top":0.997,"colors":"#c9d2f7 #8f93f4 #5f4be0 #c93aa8 #f77a3c #ffe544"},
+{"id":"fires","group":"Nature","name":"Fires","unit":"fire detections a year","note":"Fires seen by satellite each year, mean of 2022 to 2025, farm burning included","gamma":0.75,"top":0.997,"colors":"#f5e9b4 #f7cf5a #f08a2c #d43c28 #7a1c28"},
+{"id":"rainfall","group":"Climate","name":"Rainfall","unit":"mm a year","note":"Rain in a year, mean of 2016 to 2025","gamma":1,"from":"min","top":0.997,"tall":0.7,"colors":"#f3bd6c #c6e26c #6ed9ac #43b5e8 #3b74e0 #5b2cae"},
+{"id":"typhoons","group":"Climate","name":"Typhoons","unit":"storms since 1980","note":"Storms passing within 100 km, 1980 to 2025","gamma":1,"tall":0.8,"colors":"#d0ecf1 #82def3 #4fa6f1 #5a5de8 #a63cd8 #ff4f86"},
+{"id":"rice","group":"Farming","name":"Rice","unit":"hectares harvested","note":"Hectares of rice harvested, 2020 estimate; land with two harvests counts twice","gamma":0.85,"top":0.997,"tall":0.8,"colors":"#c6ec8c #93d65c #55b23c #e6c43a #f29f1e"},
+{"id":"coffee","group":"Farming","name":"Coffee","unit":"hectares harvested","note":"Hectares of coffee harvested, 2020 estimate","gamma":0.6,"top":0.998,"colors":"#eee0cd #d3a570 #a9692f #6b391a #35180c"},
+{"id":"earthquakes","group":"Nature","name":"Earthquakes","unit":"earthquakes within 50 km","note":"Earthquakes in the USGS catalogue since 1900 with a centre within 50 km","gamma":0.6,"colors":"#f3ddce #f7ab6c #ee5f4a #b02d72 #3b1f5c"},
+{"id":"wind_power","group":"Energy","name":"Wind power","unit":"MW","note":"Capacity of the wind farms in operation, March 2026","gamma":0.55,"top":1,"colors":"#d6eef3 #7fdde8 #38a2e6 #2f58e0 #3fe0a0"},
+{"id":"night_lights","group":"People","name":"Night lights","unit":"of 63","note":"Brightness at night, 2024, on a scale from 0 to 63","gamma":0.8,"colors":"#45456a #5f4690 #c9508f #f6943c #ffe07a #fffbe8"},
+{"id":"built_up","group":"People","extra":1,"name":"Built-up land","unit":"% of land","note":"Share of land covered by buildings and roads, 2021","gamma":0.6,"colors":"#e3e0ea #b9a9d6 #8d6cc0 #c2447f #f0763f"},
+{"id":"industrial_zones","group":"People","extra":1,"name":"Industrial zones","unit":"hectares built up","note":"Built-up area inside industrial and economic zones, mostly 2020","gamma":0.5,"top":0.999,"colors":"#e2e6ec #a9bdd9 #5f8bc9 #3655a8 #f28a2e"},
+{"id":"temperature","group":"Climate","extra":1,"name":"Temperature","unit":"°C","note":"Mean temperature, 2016 to 2025; columns start from the coldest square","gamma":1.4,"from":"min","tall":0.7,"colors":"#5b7fe0 #6cc4e4 #c9e39a #f8c04e #ee6a3a #b92d3e"},
+{"id":"pm25","group":"Climate","extra":1,"name":"Fine dust (PM2.5)","unit":"µg per m³","note":"Fine dust in the air, 2025; the WHO guideline is 5","gamma":1.2,"from":"min","tall":0.8,"colors":"#d5ecdf #f3e08c #f2a650 #cf5a55 #7d2f63 #3d1d46"},
+{"id":"elevation","group":"Nature","extra":1,"name":"Elevation","unit":"metres","note":"Mean height above the sea","gamma":0.8,"top":0.999,"colors":"#b9dca8 #83b872 #c9b26a #a57a4a #7d5a48 #f1eee8"},
+{"id":"tree_cover","group":"Nature","extra":1,"name":"Tree cover","unit":"% of land","note":"Share of land under trees, 2021, planted trees included","gamma":1,"tall":0.6,"colors":"#edf0d2 #bcd98b #74b559 #348a46 #14573a"},
+{"id":"forest_loss","group":"Nature","extra":1,"name":"Tree cover lost","unit":"hectares since 2001","note":"Tree cover lost from 2001 to 2025, harvest of planted forest included","gamma":0.8,"top":0.998,"colors":"#e9ecd9 #efcf8e #e58d4c #c04a35 #6b2230"},
+{"id":"mangrove","group":"Nature","extra":1,"name":"Mangrove","unit":"% of land","note":"Share of land under mangrove, 2021","gamma":0.5,"top":0.999,"colors":"#e6eee4 #9fd3b0 #45a987 #1c7a72 #124b56"},
+{"id":"water","group":"Nature","extra":1,"name":"Water","unit":"% of land","note":"Share of the square covered by rivers, lakes and ponds, 2021","gamma":0.6,"top":0.999,"colors":"#e4eef2 #a6d8ee #58b0e8 #2d74cf #1f3f94"},
+{"id":"cropland","group":"Farming","extra":1,"name":"Cropland","unit":"% of land","note":"Share of land seen as cropland by satellite, 2021; most tree crops count as trees","gamma":0.9,"tall":0.7,"colors":"#eef0d5 #dbe28a #c4c944 #d79f2e #a8641f"},
+{"id":"hydropower","group":"Energy","extra":1,"name":"Hydropower","unit":"MW","note":"Capacity of hydropower plants in operation, March 2026","gamma":0.45,"colors":"#dbe9f3 #8cc9ee #3f93e0 #2457bd #172e78"},
+{"id":"coal_power","group":"Energy","extra":1,"name":"Coal power","unit":"MW","note":"Capacity of coal power plants in operation, March 2026","gamma":0.5,"colors":"#e6e5e3 #b3aca6 #7c706a #4c4040 #d6452c"},
+{"id":"gas_power","group":"Energy","extra":1,"name":"Oil and gas power","unit":"MW","note":"Capacity of gas and oil power plants in operation, March 2026","gamma":0.5,"colors":"#e6e9ee #a9c4ea #7a86e0 #7a48c4 #ee6fa6"},
+{"id":"solar_power","group":"Energy","extra":1,"name":"Solar power","unit":"MW","note":"Capacity of solar farms in operation, March 2026","gamma":0.5,"colors":"#f3eed8 #fbdc78 #f9b233 #ef7d22 #c2402a"},
+{"id":"bio_power","group":"Energy","extra":1,"name":"Biomass power","unit":"MW","note":"Capacity of biomass power plants in operation, March 2026","gamma":0.6,"colors":"#e8ecdd #c2d592 #8fae48 #5f7a2c #3b4d1f"},
+{"id":"power_lines","group":"Energy","extra":1,"name":"Power lines","unit":"km","note":"Length of high-voltage lines, drawn from OpenStreetMap, which is incomplete","gamma":0.7,"top":0.999,"colors":"#e3e7ea #a8d5d8 #4fb0b8 #e0a53a #e2562f"},
+{"id":"substations","group":"Energy","extra":1,"name":"Substations","unit":"substations","note":"Power substations, counted from OpenStreetMap, which is incomplete","gamma":0.6,"colors":"#e3e7ea #b6cbe4 #6f95d6 #5b55c4 #d14b8f"},
+{"id":"data_centers","group":"Energy","extra":1,"name":"Data centres","unit":"data centres","note":"Data centres known to OpenStreetMap, 6 in all","gamma":1,"tall":0.7,"colors":"#e3e7ea #9fd9d2 #3cb3b0 #2670a8 #30307c"},
+{"id":"hospitals","group":"Places","extra":1,"name":"Hospitals","unit":"hospitals","note":"Hospitals, counted from OpenStreetMap, which is incomplete","gamma":0.5,"colors":"#e6e7ea #f5b9b4 #ee7470 #d23b4e #87203f"},
+{"id":"places_of_worship","group":"Places","extra":1,"name":"Places of worship","unit":"places","note":"Places of worship, counted from OpenStreetMap, which is incomplete","gamma":0.45,"colors":"#e6e7ea #e9cf9c #dba044 #b5622d #6f2f35"},
+{"id":"cafes","group":"Places","extra":1,"name":"Cafés","unit":"cafés","note":"Cafés, counted from OpenStreetMap, which is incomplete","gamma":0.45,"colors":"#e6e7ea #ddc3a2 #ba8a58 #85552f #452a1b"},
+{"id":"dams","group":"Places","extra":1,"name":"Dams","unit":"dams","note":"Dams, counted from OpenStreetMap, which is incomplete","gamma":0.6,"colors":"#e6e7ea #b4d7e4 #62abd0 #3372ac #203f70"},
+{"id":"railways","group":"Places","extra":1,"name":"Railways","unit":"km","note":"Length of railway, from OpenStreetMap","gamma":0.7,"colors":"#e6e7ea #c4b7a8 #927c70 #5c4a4c #c43d35"},
+{"id":"golf_courses","group":"Places","extra":1,"name":"Golf courses","unit":"golf courses","note":"Golf courses in OpenStreetMap","gamma":0.8,"tall":0.8,"colors":"#e6e7ea #bfe0a0 #74bf5a #2f8f4b #17573a"}
+]}</script>

@@ -1,0 +1,12 @@
+/* Vietnam in cubes, on top of lines.css */
+.isle { position: absolute; z-index: 1; left: 0; top: 0; font-size: 13px; color: #5c6462; white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .25s; } .isle.on { opacity: 1; }
+.cubes .name h2 { font-weight: 700; } .cubes .again { margin-left: 10px; } .map.flat::after { content: "This film needs WebGL 2, which this browser does not have."; position: absolute; inset: 40% 20px auto; text-align: center; }
+.about pre { font: 14px/1.7 ui-monospace, Menlo, monospace; background: #eef3f1; padding: 14px 16px; margin-top: 12px; overflow-x: auto; border-radius: 6px; }
+.groups, .foot .pick { display: flex; flex-wrap: nowrap; justify-content: flex-start; gap: 2px 4px; overflow-x: auto; scrollbar-width: none; padding: 0 12px; } .groups::-webkit-scrollbar, .foot .pick::-webkit-scrollbar { display: none; }
+.groups > :first-child, .foot .pick::before { margin-left: auto; } .groups > :last-child, .foot .pick::after { margin-right: auto; } .foot .pick::before, .foot .pick::after { content: ""; }
+.groups button { font: inherit; font-size: 15px; color: #5c6462; background: none; border: 0; padding: 7px 10px; min-height: 38px; white-space: nowrap; cursor: pointer; flex: none; } .groups button:hover { color: #111; } .groups [aria-expanded=true] { color: #111; background: #e6ecea; border-radius: 99px; } .foot .pick { min-height: 40px; } .foot .pick button { flex: none; white-space: nowrap; } .foot .pick button[hidden] { display: none; }
+.foot .again { font: inherit; font-size: 15px; min-height: 38px; background: none; cursor: pointer; margin: 6px auto 0; color: #111; border: 1px solid #111; border-radius: 99px; padding: 6px 16px; } .foot .again:hover { background: #111; color: #fff; } .foot .again { display: block; } .foot .again[hidden] { visibility: hidden; }
+@media (min-width: 800px) { .foot .again { position: absolute; margin: 0; bottom: 42px; right: clamp(8px, 3.4vw, 44px); } }
+@media (max-width: 640px) { .groups button { font-size: 14px; padding: 6px 7px; } .groups { gap: 0; flex-wrap: wrap; justify-content: center; } .foot { display: flex; flex-direction: column; } .foot .note { min-height: 3em; display: flex; align-items: flex-end; justify-content: center; } }
+.ends { list-style: none; margin-top: 10px; } .ends li { padding: 8px 0; border-top: 1px solid #d9dfdd; } .ends a { display: block; font: 14px/1.6 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+.about pre { white-space: pre-wrap; overflow-wrap: anywhere; }

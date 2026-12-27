@@ -315,8 +315,9 @@ STORIES = {
     "asean": ("When people stop moving — Huy Le Vu", "What happened to the exports of ten Southeast Asian countries during the COVID-19 pandemic, and which government measures went with more trade, told in pictures and maps."),
     "vietnam": ("Vietnam in lines — Huy Le Vu", "Elevation, typhoons, dams, wind turbines, earthquakes, places of worship, four seasons of temperature and rain, and air quality since 1998 in Vietnam, drawn as lines."),
     "grid": ("Vietnam’s power grid in points — Huy Le Vu", "Hydropower, coal, gas, solar, wind, power lines and substations in Vietnam, one point for each."),
+    "cubes": ("Vietnam in cubes — Huy Le Vu", "People, fires, rain, typhoons, rice, coffee, earthquakes, wind power and night lights in Vietnam, one column of cubes for every 10 kilometres, with an open data API."),
 }
-LINES = ("vietnam", "grid")  # line maps: projects/lines.css with ridges.js (vietnam) or lines.js (grid), data from scripts/build_lines_data.py
+LINES = ("vietnam", "grid", "cubes")  # line maps: projects/lines.css with ridges.js (vietnam), lines.js (grid) or cubes.css + cubes.js (cubes); data from scripts/build_lines_data.py and scripts/build_vietnam_api.py
 
 
 def build_projects() -> None:
@@ -330,14 +331,15 @@ def build_projects() -> None:
             body = body.replace("{" + part.name + "}", part.read_text(encoding="utf-8"))
         head = page_head(title=title, description=description, canonical=f"{BASE_URL}/projects/{name}/")
         head = "\n".join(line for line in head.split("\n") if 'rel="stylesheet"' not in line and "<script>" not in line)
-        css, js = ("lines.css?v=8", "ridges.js?v=8" if name == "vietnam" else "lines.js?v=6") if name in LINES else ("story.css?v=5", "story.js?v=3")
+        css, js = ("lines.css?v=8", {"vietnam": "ridges.js?v=8", "grid": "lines.js?v=6", "cubes": "cubes.js?v=6"}[name]) if name in LINES else ("story.css?v=5", "story.js?v=3")
+        extra = '\n        <link rel="stylesheet" type="text/css" href="/projects/cubes.css?v=5">' if name == "cubes" else ""
         write_output(ROOT / f"projects/{name}/index.html", f"""<!DOCTYPE html>
 <html lang="en">
     <head>
 {head}
-        <link rel="stylesheet" type="text/css" href="/projects/{css}">
+        <link rel="stylesheet" type="text/css" href="/projects/{css}">{extra}
     </head>
-    <body class="{css.split(".")[0]}">
+    <body class="{css.split(".")[0]}{" cubes" if extra else ""}">
 {body}
         <script src="/projects/{js}"></script>
     </body>
@@ -474,6 +476,7 @@ def build_sitemap(posts: list[dict[str, object]]) -> None:
         "/projects/vietnam/",
         "/projects/tobacco/",
         "/projects/asean/",
+        "/projects/cubes/",
         "/projects/grid/",
         "/other/ai-mind/",
         "/other/ai-mind/hub.html",
